@@ -44,8 +44,8 @@ The brain comes before the code and serves as the starting spec.
 
 ### 2. Connect the agents
 Show the user the exact text and wait for approval before creating or changing either file, because a team may share them.
-- **AGENTS.md:** append `<template>/snippets/AGENTS.md.snippet`, unless a "Product brain" section is already there.
-- **CLAUDE.md:** append `<template>/snippets/CLAUDE.md.snippet`, leaving out any import already present.
+- **AGENTS.md:** append `<template>/agents-section.md`, unless a "Product brain" section is already there.
+- **CLAUDE.md:** append a "Product brain" heading and two import lines, `@AGENTS.md` and `@brain/BRAIN.md`, written in the file without backticks. Leave out any import already present.
 - If a file is new and the project has a remote, ask whether to commit it or exclude it like `brain/`.
 - If the files are tracked and the user doesn't want to change them, offer `CLAUDE.local.md` with the same imports, excluded from git.
 
