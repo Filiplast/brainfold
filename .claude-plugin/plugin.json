@@ -1,0 +1,10 @@
+{
+  "name": "brainfold",
+  "displayName": "Brainfold",
+  "version": "1.0.0",
+  "description": "Give every project a local brain/ folder: a product card, decisions, plans and a work log that each new coding session starts from.",
+  "author": { "name": "Filip Stępień" },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["context", "memory", "documentation", "planning", "markdown"]
+}

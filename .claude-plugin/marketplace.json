@@ -1,0 +1,12 @@
+{
+  "name": "brainfold-marketplace",
+  "description": "Install Brainfold directly from its repository",
+  "owner": { "name": "Filip Stępień" },
+  "plugins": [
+    {
+      "name": "brainfold",
+      "source": "./",
+      "description": "A local brain/ folder for every project: product card, decisions, plans and work log"
+    }
+  ]
+}
