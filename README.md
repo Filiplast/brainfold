@@ -21,6 +21,8 @@ Add Brainfold from the Claude plugin directory, or install it in Claude Code fro
 /plugin install brainfold --marketplace Filiplast/brainfold
 ```
 
+In VS Code, type `/plugins` in the Claude Code panel, add the marketplace `Filiplast/brainfold`, then install Brainfold from the list.
+
 Then open a project in Claude Code and run `/brainfold:brain-init`. Answer a few questions, review the result, and start your next session as usual.
 
 ## What it creates
